@@ -17,10 +17,13 @@ Plain HTML, CSS and about 4 KB of JavaScript, written with Claude Code and Curso
 
 | File | Purpose |
 |---|---|
-| `index.html` | Content and structure |
-| `styles.css` | All styling, design tokens at the top |
+| `index.html` | Home page: content and structure |
+| `engineering/index.html` | Engineering deep-dive page |
+| `styles.css` | All styling for both pages, design tokens at the top |
 | `main.js` | Nav state, mobile menu, reveal and counter animations |
-| `Howie_Wang_Resume.pdf` | Downloadable résumé linked from the site |
+| `img/` | Product shots used on the home page |
+| `Howie_Wang_Resume.pdf` | Solutions résumé, linked from the home page. |
+| `Howie_Wang_Resume_Engineering.pdf` | Engineering résumé, linked from the engineering page. |
 
 ## Local preview
 

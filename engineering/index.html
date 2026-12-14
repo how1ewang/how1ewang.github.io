@@ -464,7 +464,7 @@
           <li>
             <span class="process-num">01</span>
             <h3>Context engineering</h3>
-            <p>An AGENTS.md, written project rules, a prompt template and about 40 persistent memory notes — deploy rules, decisions, lessons from incidents — so every session starts from the same ground truth.</p>
+            <p>An AGENTS.md, written project rules and about 40 persistent memory notes — deploy rules, decisions, lessons from incidents — so every session starts from the same ground truth.</p>
           </li>
           <li>
             <span class="process-num">02</span>
@@ -474,7 +474,7 @@
           <li>
             <span class="process-num">03</span>
             <h3>Guarded deploys</h3>
-            <p>The script refuses a checkout that does not contain the live commit — added after finding that stale code would silently roll production back — refuses server drift, backs up, hash-verifies every file and restores the backup if a check fails.</p>
+            <p>The script refuses a checkout that does not contain the live commit — added after finding that stale code would silently roll production back — refuses server drift, backs up, hash-verifies every file and restores the backup if one fails.</p>
           </li>
           <li>
             <span class="process-num">04</span>
@@ -514,9 +514,9 @@
       <div class="container">
         <div class="cards-3">
           <article class="card reveal">
-            <div class="card-num">3,423</div>
+            <div class="card-num">3,329</div>
             <h3>districts, one picker.</h3>
-            <p>A mobile-first form with 20-country selection, cascading document types, a full province / city / district three-level selector, ID photo upload and a product-feedback survey.</p>
+            <p>A mobile-first form with a picker for 198 countries and regions, cascading document types, a full province / city / district three-level selector, ID photo upload and a product-feedback survey.</p>
           </article>
           <article class="card reveal" data-delay="1">
             <div class="card-num">3 levels</div>
@@ -524,9 +524,9 @@
             <p>An ECharts China map with national → province → city → district drill-down, volume-based colour gradients, right-click inspection and a clickable breadcrumb trail. Filters flow straight into the data table.</p>
           </article>
           <article class="card reveal" data-delay="2">
-            <div class="card-num">30 / min</div>
+            <div class="card-num">5 / min</div>
             <h3>and not one more.</h3>
-            <p>Per-IP submission limits, login lockout after repeated failures, hardened session cookies, a trusted reverse-proxy chain and CSV export with region / time / free-text filters.</p>
+            <p>Per-IP submission limits, login lockout after repeated failures, hardened session cookies, a trusted reverse-proxy chain, region / time / free-text list filters and full CSV export.</p>
           </article>
         </div>
 
@@ -534,8 +534,8 @@
           <div class="pipeline-caption" id="pipelineCaption">Sync pipeline to the main platform</div>
           <ol class="pipeline-steps">
             <li><span class="pipeline-step">Submit</span><span class="pipeline-desc">Form posts to SQLite; row committed first</span></li>
-            <li><span class="pipeline-step">Enqueue</span><span class="pipeline-desc">Sync job written in the same transaction</span></li>
-            <li><span class="pipeline-step">Push</span><span class="pipeline-desc">HMAC-signed webhook, exponential back-off ×30</span></li>
+            <li><span class="pipeline-step">Enqueue</span><span class="pipeline-desc">Sync job queued as soon as the row is saved</span></li>
+            <li><span class="pipeline-step">Push</span><span class="pipeline-desc">Token-authenticated webhook, exponential back-off ×30</span></li>
             <li><span class="pipeline-step">Match</span><span class="pipeline-desc">Country + ID number, then phone</span></li>
             <li><span class="pipeline-step">Claim</span><span class="pipeline-desc">Placeholder member bound on first WeChat login</span></li>
           </ol>
@@ -554,7 +554,7 @@
         <div class="skills reveal">
           <div class="skill-group">
             <h3>AI-native development</h3>
-            <p>Claude Code (agentic coding, parallel sessions) and Cursor (agent mode, cloud agents); context engineering with an AGENTS.md, written project rules, a prompt template and persistent agent memory; spec-first prompts; human-in-the-loop approval gates; test- and audit-based verification of AI-written code</p>
+            <p>Claude Code (agentic coding, parallel sessions) and Cursor (agent mode, cloud agents); context engineering with an AGENTS.md, written project rules and persistent agent memory; spec-first prompts; human-in-the-loop approval gates; test- and audit-based verification of AI-written code</p>
           </div>
           <div class="skill-group">
             <h3>Back end</h3>
@@ -574,7 +574,7 @@
           </div>
           <div class="skill-group">
             <h3>Cloud, operations &amp; quality</h3>
-            <p>Alibaba Cloud ECS / OSS / DNS, Nginx reverse proxy &amp; HTTPS, Let's Encrypt, PM2, hash-verified one-command deploys that restore the backup if a check fails; Jest &amp; Supertest (980+ cases), GitHub Actions CI with Docker build, ESLint at zero errors, miniprogram-ci uploads</p>
+            <p>Alibaba Cloud ECS / OSS / DNS, Nginx reverse proxy &amp; HTTPS, Let's Encrypt, PM2, one-command deploys that hash-verify every file and restore the backup if one fails; Jest &amp; Supertest (980+ cases), GitHub Actions CI with Docker build, ESLint at zero errors, miniprogram-ci uploads</p>
           </div>
         </div>
       </div>
@@ -615,7 +615,7 @@
           <li>
             <span class="process-num">05</span>
             <h3>Ship</h3>
-            <p>One command diffs against the live commit, backs up, verifies every file and restores the backup if a check fails. Mini Program builds uploaded by script. HTTPS, DNS and CDN configured end to end.</p>
+            <p>One command diffs against the live commit, backs up, hash-verifies every file and restores the backup if one fails. Mini Program builds uploaded by script. HTTPS, DNS and a custom media domain configured end to end.</p>
           </li>
           <li>
             <span class="process-num">06</span>
