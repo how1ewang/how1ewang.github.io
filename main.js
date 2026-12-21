@@ -74,12 +74,12 @@
     var duration = 1400;
     var start = null;
     var done = false;
-    function finish() { if (!done) { done = true; el.textContent = String(target); } }
+    function finish() { if (!done) { done = true; el.textContent = target.toLocaleString('en-AU'); } }
     function frame(ts) {
       if (done) return;
       if (start === null) start = ts;
       var p = Math.min(1, (ts - start) / duration);
-      el.textContent = String(Math.round(easeOutCubic(p) * target));
+      el.textContent = Math.round(easeOutCubic(p) * target).toLocaleString('en-AU');
       if (p < 1) requestAnimationFrame(frame); else finish();
     }
     el.textContent = '0';
