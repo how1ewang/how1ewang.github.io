@@ -10,7 +10,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Howie Wang — AI-native full-stack engineer">
-  <meta property="og:description" content="One engineer, AI agents, the whole system. A production commerce platform — 140K lines, 2,500+ tests, 55 migrations, an LLM staff assistant — built solo with Claude Code and Cursor.">
+  <meta property="og:description" content="One engineer, AI agents, the whole system. A production commerce platform — 230K+ lines, 7,500+ tests, 80+ migrations, an LLM staff assistant — built solo with Claude Code and Cursor.">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='26' font-weight='600' fill='%23fff'%3EHW%3C/text%3E%3C/svg%3E">
@@ -85,19 +85,19 @@
 
       <div class="stats container reveal" data-delay="4" aria-label="Key numbers">
         <div class="stat">
-          <div class="stat-value"><span data-count="140">140</span>K</div>
-          <div class="stat-label">lines of code, written by AI agents I directed</div>
+          <div class="stat-value"><span data-count="230">230</span>K+</div>
+          <div class="stat-label">lines of code and tests, written by AI agents I directed</div>
         </div>
         <div class="stat">
-          <div class="stat-value"><span data-count="2500">2,500</span>+</div>
-          <div class="stat-label">automated tests guarding every change</div>
+          <div class="stat-value"><span data-count="7500">7,500</span>+</div>
+          <div class="stat-label">automated tests before a release</div>
         </div>
         <div class="stat">
-          <div class="stat-value"><span data-count="55">55</span></div>
+          <div class="stat-value"><span data-count="80">80</span>+</div>
           <div class="stat-label">database migrations in production</div>
         </div>
         <div class="stat">
-          <div class="stat-value"><span data-count="95">95</span></div>
+          <div class="stat-value"><span data-count="89">89</span></div>
           <div class="stat-label">UI pages across console and Mini Program</div>
         </div>
         <div class="stat">
@@ -137,12 +137,12 @@
           <div class="arch-row arch-row-3">
             <div class="arch-node">
               <div class="arch-node-kicker">Staff console</div>
-              <div class="arch-node-title">37 pages</div>
+              <div class="arch-node-title">35 pages</div>
               <div class="arch-node-desc">Drag-and-drop page builder, orders &amp; after-sales, members &amp; tiers, coupons, finance reconciliation, anti-counterfeit traceability.</div>
             </div>
             <div class="arch-node">
               <div class="arch-node-kicker">WeChat Mini Program</div>
-              <div class="arch-node-title">58 pages</div>
+              <div class="arch-node-title">54 pages</div>
               <div class="arch-node-desc">Dynamic home-page renderer, catalogue &amp; cart, in-app payment, points and wallet, team hierarchy, academy.</div>
             </div>
             <div class="arch-node">
@@ -157,7 +157,7 @@
           <div class="arch-row">
             <div class="arch-node arch-node-core">
               <div class="arch-node-kicker">Node.js · Express API</div>
-              <div class="arch-node-title">22 route modules · 70+ services</div>
+              <div class="arch-node-title">20+ route modules · 120+ services</div>
               <div class="arch-node-desc">JWT + RBAC at the endpoint level · layered middleware for auth, tiered rate limiting and error handling · order-payment ledger · reward settlement · LLM assistant · audit log.</div>
             </div>
           </div>
@@ -167,7 +167,7 @@
           <div class="arch-row arch-row-4">
             <div class="arch-node arch-node-sm">
               <div class="arch-node-kicker">PostgreSQL</div>
-              <div class="arch-node-desc">55 incremental migrations · dual-track JSON fallback during the move</div>
+              <div class="arch-node-desc">80+ incremental migrations · dual-track JSON fallback during the move</div>
             </div>
             <div class="arch-node arch-node-sm">
               <div class="arch-node-kicker">Alibaba Cloud</div>
@@ -202,7 +202,7 @@
           <article class="card reveal">
             <div class="card-num">82%</div>
             <h3>of server egress was video.</h3>
-            <p>Home-page videos streamed through the app server on a metered 50 Mbps line, and the storage service's default domain forces a download, so the Mini Program could not play from it. A custom domain on the bucket, automated certificate renewal and server-side URL rewriting behind one setting moved video off the server.</p>
+            <p>Home-page videos streamed through the app server on a metered 50 Mbps line, and the storage service's default domain forces a download, so the Mini Program could not play from it. A custom domain on the bucket, automatic certificate renewal and server-side URL rewriting behind one setting moved playback off the server.</p>
           </article>
           <article class="card reveal" data-delay="1">
             <div class="card-num">21×</div>
@@ -217,7 +217,7 @@
           <article class="card reveal">
             <div class="card-num">403</div>
             <h3>on a QR code, traced to the proxy.</h3>
-            <p>Referral posters rendered without their QR code. Logs showed the images failing with 403: a proxy rule covered one storage prefix and refused the rest, by design, to protect ID photos. A rule for the QR prefix only fixed it with no release; private paths and traversal attempts were verified still refused.</p>
+            <p>Share posters rendered without their QR code. Logs showed the images failing with 403: a proxy rule covered one storage prefix and refused the rest, by design, to protect ID photos. A rule for the QR prefix only fixed it with no release; private paths and traversal attempts were verified still refused.</p>
           </article>
           <article class="card reveal" data-delay="1">
             <div class="card-num">&lt;1 min</div>
@@ -255,10 +255,10 @@
             <p>
               Staff can ask in the console and in the registration tool's admin; it runs on a Qwen
               model via an OpenAI-compatible chat API with tool calling. BM25 keyword retrieval over
-              350+ knowledge sections and live catalogue data, filtered by role; 18 read-only tools,
+              300+ knowledge sections and live catalogue data, filtered by role; 18 read-only tools,
               each tied to the permission of the page it mirrors; personal data masked before text goes
               to the model; answers checked by code for sources or numbers the model never saw. A
-              292-question evaluation set (rule-graded, 99 held out) is built; a scored run on a live
+              295-question evaluation set (rule-graded, 99 held out) is built; a scored run on a live
               model is next.
             </p>
           </article>
@@ -270,9 +270,9 @@
             </div>
             <h3>A database migration that could be undone.</h3>
             <p>
-              Dual-track reads — PostgreSQL first, JSON files as fallback — moved the platform from
+              Dual-track reads — PostgreSQL first, JSON files as fallback — moved the platform's main data from
               file storage to PostgreSQL one data type at a time before launch, with one environment
-              variable to fall back. 55 incremental migrations apply themselves at boot.
+              variable to fall back. 80+ incremental migrations apply themselves at boot.
             </p>
           </article>
 
@@ -283,8 +283,8 @@
             </div>
             <h3>Defence in depth, not a checkbox.</h3>
             <p>
-              Helmet headers, fine-grained CORS, tiered rate limits for login, form submission and the assistant, RBAC on
-              every endpoint, PII masking on list responses, audit trails with IP and operator, and
+              Helmet headers, fine-grained CORS, tiered rate limits for login, form submission and the assistant, staff
+              permissions denied by default, PII masking on list responses, audit trails with IP and operator, and
               constant-time token comparison via <code>crypto.timingSafeEqual</code>.
             </p>
           </article>
@@ -299,21 +299,21 @@
               WeChat Pay v3 (JSAPI, its in-app payment mode) and account-balance payment share one
               order-payment ledger. The merchant account is on WeChat's public-key mode, which the
               SDK's certificate lookup does not cover, so the server verifies callback signatures
-              itself (RSA-SHA256, with a five-minute replay window). Connection-tested against the
-              live merchant account.
+              itself (RSA-SHA256, with a five-minute replay window). Store checkout has been open to
+              customers since 24 December 2026.
             </p>
           </article>
 
           <article class="tile tile-2 reveal" data-delay="2">
             <div class="tile-top">
               <span class="tile-kicker">Quality</span>
-              <span class="tile-metric">2,500+ tests</span>
+              <span class="tile-metric">7,500+ tests</span>
             </div>
             <h3>Green before it ships.</h3>
             <p>
-              100 Jest suites cover API contracts, permissions, sync, points and security; a separate
-              set of 480+ tests runs against a real PostgreSQL 18 database. GitHub Actions runs both on every
-              pull request and every push to <code>main</code>, where it also builds the Docker image.
+              240+ Jest suites cover API contracts, permissions, sync, points and security; a separate
+              set of 2,100+ tests runs against a real PostgreSQL 18 database. Both run before a release, on my
+              machine or in GitHub Actions, where the Docker image is built too.
             </p>
           </article>
 
@@ -475,7 +475,7 @@
           <li>
             <span class="process-num">01</span>
             <h3>Context engineering</h3>
-            <p>An AGENTS.md, written project rules and about 60 persistent memory notes — deploy rules, decisions, lessons from incidents — so every session starts from the same ground truth.</p>
+            <p>An AGENTS.md, written project rules and persistent memory notes — deploy rules, decisions, lessons from incidents — so every session starts from the same ground truth.</p>
           </li>
           <li>
             <span class="process-num">02</span>
@@ -490,7 +490,7 @@
           <li>
             <span class="process-num">04</span>
             <h3>Verification over trust</h3>
-            <p>2,500+ tests in 100+ suites, 480+ of them against a real PostgreSQL database, plus scripted production audits. When agents documented all 492 source files, comparing the code with comments stripped proved nothing else had changed.</p>
+            <p>7,500+ tests, 2,100+ of them against a real PostgreSQL database, plus scripted production audits. When agents documented all 492 source files, comparing the code with comments stripped proved nothing else had changed.</p>
           </li>
           <li>
             <span class="process-num">05</span>
@@ -500,7 +500,7 @@
           <li>
             <span class="process-num">06</span>
             <h3>Incidents become rules</h3>
-            <p>A process-manager update once took both apps down for 48 seconds. The root cause, and the rule against repeating it, went into the agents' memory the same day.</p>
+            <p>A process-manager update once took both apps down for 48 seconds. The root cause, and the rule against repeating it, went into the project's rules.</p>
           </li>
         </ol>
       </div>
@@ -535,9 +535,9 @@
             <p>An ECharts China map with national → province → city → district drill-down, volume-based colour gradients, right-click inspection and a clickable breadcrumb trail. Filters flow straight into the data table.</p>
           </article>
           <article class="card reveal" data-delay="2">
-            <div class="card-num">5 / min</div>
+            <div class="card-num">30 / min</div>
             <h3>and not one more.</h3>
-            <p>Per-IP submission limits, login lockout after repeated failures, hardened session cookies, a trusted reverse-proxy chain, region / time / free-text list filters and full CSV export.</p>
+            <p>Per-IP submission limits, login lockout after repeated failures, hardened session cookies, a trusted reverse-proxy chain, region / time / free-text list filters and Excel export.</p>
           </article>
         </div>
 
@@ -573,7 +573,7 @@
           </div>
           <div class="skill-group">
             <h3>Front end</h3>
-            <p>HTML / CSS / JavaScript, native WeChat Mini Program (WXML / WXSS), ECharts data visualisation, a 9,000-line drag-and-drop page builder with no framework</p>
+            <p>HTML / CSS / JavaScript, native WeChat Mini Program (WXML / WXSS), ECharts data visualisation, a 10,000-line drag-and-drop page builder with no framework</p>
           </div>
           <div class="skill-group">
             <h3>Payments &amp; integrations</h3>
@@ -581,11 +581,11 @@
           </div>
           <div class="skill-group">
             <h3>Data</h3>
-            <p>PostgreSQL schema design and 55 incremental migrations, a dual-track PG / JSON move with fallback, SQLite, PII masking, financial ledgers</p>
+            <p>PostgreSQL schema design and 80+ incremental migrations, a dual-track PG / JSON move with fallback, SQLite, PII masking, financial ledgers</p>
           </div>
           <div class="skill-group">
             <h3>Cloud, operations &amp; quality</h3>
-            <p>Alibaba Cloud ECS / OSS / DNS, Nginx reverse proxy &amp; HTTPS, Let's Encrypt, PM2, one-command deploys that hash-verify every file and restore the backup if one fails; Jest &amp; Supertest (2,500+ tests), GitHub Actions CI with a PostgreSQL job and a Docker build, backup-restore drills, ESLint, miniprogram-ci uploads</p>
+            <p>Alibaba Cloud ECS / OSS / DNS, Nginx reverse proxy &amp; HTTPS, Let's Encrypt, PM2, one-command deploys that hash-verify every file and restore the backup if one fails; Jest &amp; Supertest (7,500+ tests), GitHub Actions CI with a PostgreSQL job and a Docker build, backup-restore drills, ESLint, miniprogram-ci uploads</p>
           </div>
         </div>
       </div>
@@ -611,17 +611,17 @@
           <li>
             <span class="process-num">02</span>
             <h3>Design</h3>
-            <p>Schema first. 55 migrations and one order-payment ledger carried ten months of changing requirements since the first commit; the permission model was rebuilt once the real staff roles were known.</p>
+            <p>Schema first. 80+ migrations and one order-payment ledger carried ten months of changing requirements since the first commit; the permission model was rebuilt once the real staff roles were known.</p>
           </li>
           <li>
             <span class="process-num">03</span>
             <h3>Build</h3>
-            <p>140K lines across console, Mini Program and API, written by AI agents from my specs. Fragile modules documented and guarded with targeted tests.</p>
+            <p>230K+ lines across console, Mini Program, API and tests, written by AI agents from my specs. Fragile modules documented and guarded with targeted tests.</p>
           </li>
           <li>
             <span class="process-num">04</span>
             <h3>Verify</h3>
-            <p>2,500+ automated tests, CI on every pull request, production audits of every screen and endpoint, and a launch-readiness checklist.</p>
+            <p>7,500+ automated tests before a release, production audits of every screen and endpoint, and a launch-readiness checklist.</p>
           </li>
           <li>
             <span class="process-num">05</span>
